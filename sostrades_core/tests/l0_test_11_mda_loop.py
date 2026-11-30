@@ -813,6 +813,8 @@ class TestMDALoop(unittest.TestCase):
 
         assert values_dict['EE.linear_solver_MDA_options']['tol'] == NR.settings.linear_solver_tolerance
         assert values_dict['EE.linear_solver_MDA_options']['max_iter'] == NR.settings.linear_solver_settings.maxiter
+        for mda_sequence in inner_mda.mda_sequence:
+            assert mda_sequence.settings.linear_solver == mda.linear_solver_MDA
 
         # Execute and redo the checks, to ensure that GEMSEO receveived the right options
         exec_eng.execute()
