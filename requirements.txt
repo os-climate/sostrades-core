@@ -7,7 +7,7 @@ chaospy==4.3.18
 cma==4.2.0
 cvxpy==1.6.6
 db-dtypes==1.2.0
-gitpython==3.1.62
+gitpython==3.2.1
 matplotlib==3.10.6
 numpy==2.3.3
 numpoly==1.2.14  # last version with wheel
@@ -15,7 +15,7 @@ openturns==1.25
 pandas==2.3.2
 plotly==6.3.0
 pycryptodome==3.23.0
-PyYAML==6.0.2
+PyYAML==6.0.4
 scipy==1.15.2
 six==1.17.0
 sympy==1.14.0
